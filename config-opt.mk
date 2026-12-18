@@ -40,10 +40,10 @@ GHDL_VERSION = v6.0.0
 GHDLSYNTH_VERSION = ghdl-v6.0.0
 
 # Pin nvc version
-NVC_VERSION = r1.21.0
+NVC_VERSION = r1.23.1
 
 # Pin yavs version
-YAVS_VERSION = v0.21.2
+YAVS_VERSION = v0.22.1
 
 # Pin yosys version
 YOSYS_VERSION = v0.64
