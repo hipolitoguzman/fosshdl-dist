@@ -76,6 +76,7 @@ RUN \
 RUN \
   pip3 install setuptools ; \
   pip3 install vunit-hdl --no-build-isolation ; \
+  pip3 install vunit-osvvm --no-build-isolation ; \
   pip3 install vunit-yavs --no-build-isolation
 
 # Solve weird issue which makes nextpnr not find libQt5Core sometimes
