@@ -68,7 +68,7 @@ RUN \
   pip3 install numpy ; \
   pip3 install oct2py ; \
   pip3 install --upgrade amaranth[builtin-yosys] ; \
-  pip3 install cocotb ;
+  pip3 install cocotb cocotbext-yavs ;
 
 # Recent VUnit versions seem to have some trouble with their installation under
 # new distros (for example ubuntu:24.04), that are fixed using
